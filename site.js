@@ -138,7 +138,7 @@ function initReveal() {
 }
 
 function initActiveNav() {
-  const links = Array.from(document.querySelectorAll(".main-nav a"));
+  const links = Array.from(document.querySelectorAll('.main-nav a[href^="#"]'));
   if (!links.length || !("IntersectionObserver" in window)) return;
 
   const linksById = new Map(
